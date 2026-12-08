@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-07T03:08:55.569591Z",
+    "updated_at": "2026-12-08T06:55:45.078992Z",
     "year": 2026,
     "version": "3.5"
   },
@@ -71,10 +71,6 @@
     }
   ],
   "sofr": [
-    {
-      "date": "2026-07-27",
-      "rate": 3.64
-    },
     {
       "date": "2026-07-28",
       "rate": 3.65
@@ -430,13 +426,17 @@
     {
       "date": "2026-12-03",
       "rate": 3.93
+    },
+    {
+      "date": "2026-12-04",
+      "rate": 3.91
     }
   ],
   "fed_funds_target": {
     "upper": 4.0,
-    "upper_date": "2026-12-06",
+    "upper_date": "2026-12-07",
     "lower": 3.75,
-    "lower_date": "2026-12-06"
+    "lower_date": "2026-12-07"
   },
   "polymarket": [
     {
@@ -2961,10 +2961,10 @@
             "아니오"
           ],
           "prices": [
-            0.978,
-            0.022
+            0.986,
+            0.014
           ],
-          "volume": 368843.87997799995
+          "volume": 370043.78239
         },
         {
           "question_en": "Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
@@ -2979,10 +2979,10 @@
             "아니오"
           ],
           "prices": [
-            0.0115,
-            0.9885
+            0.0135,
+            0.9865
           ],
-          "volume": 397693.954708
+          "volume": 399490.78888300003
         },
         {
           "question_en": "Will the Fed Hike–Hike–Hike in the next three decisions (Sep–Oct–Dec)?",
@@ -3105,10 +3105,10 @@
             "아니오"
           ],
           "prices": [
-            0.0065,
-            0.9935
+            0.0025,
+            0.9975
           ],
-          "volume": 111716.37848000003
+          "volume": 112436.12813600003
         }
       ]
     },
@@ -3135,7 +3135,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 16333654.579580998
+          "volume": 17856565.140580997
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
@@ -3150,10 +3150,10 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.0015,
+            0.9985
           ],
-          "volume": 23308050.723096002
+          "volume": 25518676.947125003
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the December 2026 meeting?",
@@ -3168,10 +3168,10 @@
             "아니오"
           ],
           "prices": [
-            0.013,
-            0.987
+            0.014,
+            0.986
           ],
-          "volume": 29580844.308500998
+          "volume": 32154825.632294
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
@@ -3186,10 +3186,10 @@
             "아니오"
           ],
           "prices": [
-            0.974,
-            0.026
+            0.9785,
+            0.0215
           ],
-          "volume": 23196260.036378004
+          "volume": 25203299.854012
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
@@ -3204,10 +3204,10 @@
             "아니오"
           ],
           "prices": [
-            0.0105,
-            0.9895
+            0.0075,
+            0.9925
           ],
-          "volume": 20424880.188179005
+          "volume": 22073100.35590201
         }
       ]
     },
@@ -3231,10 +3231,10 @@
             "아니오"
           ],
           "prices": [
-            0.9875,
-            0.0125
+            0.9845,
+            0.0155
           ],
-          "volume": 3718799.524365
+          "volume": 3996630.162594001
         }
       ]
     },
@@ -3279,7 +3279,7 @@
             0.005,
             0.995
           ],
-          "volume": 64232.150719
+          "volume": 64273.95071899999
         },
         {
           "question_en": "Will the Fed’s upper bound reach 5.25% or higher before 2027?",
@@ -3312,10 +3312,10 @@
             "아니오"
           ],
           "prices": [
-            0.0175,
-            0.9825
+            0.017,
+            0.983
           ],
-          "volume": 61765.047977
+          "volume": 62212.24069599999
         },
         {
           "question_en": "Will the Fed’s upper bound reach 4.75% or higher before 2027?",
@@ -3348,8 +3348,8 @@
             "아니오"
           ],
           "prices": [
-            0.979,
-            0.021
+            0.9785,
+            0.0215
           ],
           "volume": 216160.87162200004
         },
@@ -3384,8 +3384,8 @@
             "아니오"
           ],
           "prices": [
-            0.0065,
-            0.9935
+            0.0055,
+            0.9945
           ],
           "volume": 3164.6288609999997
         },
@@ -3474,10 +3474,10 @@
             "아니오"
           ],
           "prices": [
-            0.0065,
-            0.9935
+            0.006,
+            0.994
           ],
-          "volume": 110710.29590499999
+          "volume": 110851.64590500001
         },
         {
           "question_en": "Will the Fed’s lower bound reach 0.25% or lower before 2027?",
@@ -3510,8 +3510,8 @@
             "아니오"
           ],
           "prices": [
-            0.007,
-            0.993
+            0.0075,
+            0.9925
           ],
           "volume": 24602.213445
         },
@@ -3549,7 +3549,7 @@
             0.009,
             0.991
           ],
-          "volume": 235860.57795299997
+          "volume": 235860.577953
         },
         {
           "question_en": "Will the Fed’s lower bound reach 2.75% or lower before 2027?",
@@ -3564,8 +3564,8 @@
             "아니오"
           ],
           "prices": [
-            0.0095,
-            0.9905
+            0.01,
+            0.99
           ],
           "volume": 389602.463833
         },
@@ -3582,8 +3582,8 @@
             "아니오"
           ],
           "prices": [
-            0.0085,
-            0.9915
+            0.008,
+            0.992
           ],
           "volume": 325385.463099
         },
@@ -3699,10 +3699,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0155,
+            0.9845
           ],
-          "volume": 136118.83543799998
+          "volume": 136199.84543799996
         },
         {
           "question_en": "Macron out by October 31, 2025?",
@@ -3780,10 +3780,10 @@
             "아니오"
           ],
           "prices": [
-            0.0345,
-            0.9655
+            0.0205,
+            0.9795
           ],
-          "volume": 239890.26584
+          "volume": 241702.85584000006
         }
       ]
     },
@@ -3825,10 +3825,10 @@
             "아니오"
           ],
           "prices": [
-            0.029,
-            0.971
+            0.03,
+            0.97
           ],
-          "volume": 161688.023553
+          "volume": 161735.523553
         },
         {
           "question_en": "NATO/EU troops fighting in Ukraine in June 30, 2026?",
@@ -3927,7 +3927,7 @@
             0.2,
             0.8
           ],
-          "volume": 692.639696
+          "volume": 702.639696
         },
         {
           "question_en": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2026?",
@@ -3942,10 +3942,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0155,
+            0.9845
           ],
-          "volume": 110463.84893699999
+          "volume": 110493.848937
         }
       ]
     },
@@ -4023,10 +4023,10 @@
             "아니오"
           ],
           "prices": [
-            0.345,
-            0.655
+            0.34,
+            0.66
           ],
-          "volume": 69197.931491
+          "volume": 83047.00613899999
         },
         {
           "question_en": "Taylor Swift pregnant before 2028?",
@@ -4041,10 +4041,10 @@
             "아니오"
           ],
           "prices": [
-            0.845,
-            0.155
+            0.8,
+            0.2
           ],
-          "volume": 5577.5136219999995
+          "volume": 13997.264283999997
         },
         {
           "question_en": "Taylor Swift pregnant by June 30, 2027?",
@@ -4059,10 +4059,10 @@
             "아니오"
           ],
           "prices": [
-            0.74,
-            0.26
+            0.735,
+            0.265
           ],
-          "volume": 7966.988699000001
+          "volume": 19622.693529999997
         }
       ]
     },
@@ -4176,10 +4176,10 @@
             "아니오"
           ],
           "prices": [
-            0.029,
-            0.971
+            0.027,
+            0.973
           ],
-          "volume": 7966.563546999999
+          "volume": 7966.563547
         },
         {
           "question_en": "Mike Johnson out as Speaker by October 31?",
@@ -4275,10 +4275,10 @@
             "아니오"
           ],
           "prices": [
-            0.065,
-            0.935
+            0.07,
+            0.93
           ],
-          "volume": 120513.032281
+          "volume": 120523.03228100002
         }
       ]
     },
@@ -4338,10 +4338,10 @@
             "아니오"
           ],
           "prices": [
-            0.0225,
-            0.9775
+            0.0095,
+            0.9905
           ],
-          "volume": 1090230.3308710002
+          "volume": 1090624.0808710004
         },
         {
           "question_en": "US x Russia military clash by January 31, 2026?",
@@ -4401,10 +4401,10 @@
             "아니오"
           ],
           "prices": [
-            0.0135,
-            0.9865
+            0.016,
+            0.984
           ],
-          "volume": 599883.472182
+          "volume": 605114.321111
         },
         {
           "question_en": "Will Russia invade a NATO country by June 30, 2026?",
@@ -4482,10 +4482,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0155,
+            0.9845
           ],
-          "volume": 708823.0389670001
+          "volume": 708823.038967
         },
         {
           "question_en": "Israel and Syria normalize relations by June 30, 2026?",
@@ -4545,10 +4545,10 @@
             "아니오"
           ],
           "prices": [
-            0.02,
-            0.98
+            0.0125,
+            0.9875
           ],
-          "volume": 1188524.7676710002
+          "volume": 1195201.1575710003
         },
         {
           "question_en": "Will 2 Fed rate hikes happen in 2026?",
@@ -4563,10 +4563,10 @@
             "아니오"
           ],
           "prices": [
-            0.969,
-            0.031
+            0.9785,
+            0.0215
           ],
-          "volume": 361123.013332
+          "volume": 364571.73619
         },
         {
           "question_en": "Will 3 Fed rate hikes happen in 2026?",
@@ -4581,10 +4581,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0085,
+            0.9915
           ],
-          "volume": 256301.956669
+          "volume": 257463.30666899995
         },
         {
           "question_en": "Will 4 Fed rate hikes happen in 2026?",
@@ -4644,10 +4644,10 @@
             "아니오"
           ],
           "prices": [
-            0.9875,
-            0.0125
+            0.99,
+            0.01
           ],
-          "volume": 10094479.893625002
+          "volume": 10106010.571041001
         },
         {
           "question_en": "Will 1 Fed rate cut happen in 2026?",
@@ -4662,10 +4662,10 @@
             "아니오"
           ],
           "prices": [
-            0.0045,
-            0.9955
+            0.0035,
+            0.9965
           ],
-          "volume": 4108066.7336780005
+          "volume": 4137223.6796779996
         },
         {
           "question_en": "Will 2 Fed rate cuts happen in 2026?",
@@ -4680,10 +4680,10 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.0015,
+            0.9985
           ],
-          "volume": 3755075.300158
+          "volume": 3779417.1038260004
         },
         {
           "question_en": "Will 3 Fed rate cuts happen in 2026?",
@@ -4701,7 +4701,7 @@
             0.0015,
             0.9985
           ],
-          "volume": 3128200.4201889997
+          "volume": 3137400.2471890007
         },
         {
           "question_en": "Will 4 Fed rate cuts happen in 2026?",
@@ -4719,7 +4719,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 2869180.03299
+          "volume": 2869220.1129900003
         },
         {
           "question_en": "Will 5 Fed rate cuts happen in 2026?",
@@ -4887,10 +4887,10 @@
             "아니오"
           ],
           "prices": [
-            0.01,
-            0.99
+            0.0105,
+            0.9895
           ],
-          "volume": 273363.412746
+          "volume": 273367.41274600005
         }
       ]
     },
@@ -5022,10 +5022,10 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.003,
+            0.997
           ],
-          "volume": 564725.115296
+          "volume": 564869.2139590003
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 4.0% at the end of 2026?",
@@ -5040,10 +5040,10 @@
             "아니오"
           ],
           "prices": [
-            0.015,
-            0.985
+            0.009,
+            0.991
           ],
-          "volume": 1424684.0654220001
+          "volume": 1427483.105532
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?",
@@ -5058,10 +5058,10 @@
             "아니오"
           ],
           "prices": [
-            0.9615,
-            0.0385
+            0.9655,
+            0.0345
           ],
-          "volume": 641093.0979749999
+          "volume": 641694.312725
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be ≥ 4.5% at the end of 2026?",
@@ -5076,10 +5076,10 @@
             "아니오"
           ],
           "prices": [
-            0.012,
-            0.988
+            0.013,
+            0.987
           ],
-          "volume": 2454405.882857
+          "volume": 2454521.939637
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be ≤1.0% at the end of 2026?",
@@ -5097,7 +5097,7 @@
             0.0015,
             0.9985
           ],
-          "volume": 336560.460299
+          "volume": 337451.9802990001
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 1.25% at the end of 2026?",
@@ -5112,10 +5112,10 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.0015,
+            0.9985
           ],
-          "volume": 165146.75764499998
+          "volume": 165429.72070099995
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 1.5% at the end of 2026?",
@@ -5151,7 +5151,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 169488.455996
+          "volume": 169493.755996
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 2.0% at the end of 2026?",
@@ -5166,10 +5166,10 @@
             "아니오"
           ],
           "prices": [
-            0.0015,
-            0.9985
+            0.0005,
+            0.9995
           ],
-          "volume": 285141.278595
+          "volume": 285212.58059499995
         }
       ]
     },
@@ -5364,10 +5364,10 @@
             "아니오"
           ],
           "prices": [
-            0.0285,
-            0.9715
+            0.0305,
+            0.9695
           ],
-          "volume": 202926.35129600004
+          "volume": 203068.436603
         }
       ]
     },
@@ -5391,8 +5391,8 @@
             "아니오"
           ],
           "prices": [
-            0.0945,
-            0.9055
+            0.102,
+            0.898
           ],
           "volume": 14085.528073000001
         },
@@ -5616,10 +5616,10 @@
             "아니오"
           ],
           "prices": [
-            0.0125,
-            0.9875
+            0.0075,
+            0.9925
           ],
-          "volume": 33623.23515
+          "volume": 34953.23515
         },
         {
           "question_en": "Will the Fed Pause-Pause-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -5652,10 +5652,10 @@
             "아니오"
           ],
           "prices": [
-            0.517,
-            0.483
+            0.545,
+            0.455
           ],
-          "volume": 180314.66542199996
+          "volume": 194026.375908
         },
         {
           "question_en": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -5670,10 +5670,10 @@
             "아니오"
           ],
           "prices": [
-            0.42,
-            0.58
+            0.425,
+            0.575
           ],
-          "volume": 194714.13733
+          "volume": 196128.51875999998
         },
         {
           "question_en": "Will the Fed decide differently in the next three decisions (Oct-Dec-Jan)?",
@@ -5688,10 +5688,10 @@
             "아니오"
           ],
           "prices": [
-            0.021,
-            0.979
+            0.02,
+            0.98
           ],
-          "volume": 18036.74548
+          "volume": 18120.74548
         }
       ]
     },
@@ -5715,10 +5715,10 @@
             "아니오"
           ],
           "prices": [
-            0.009,
-            0.991
+            0.0085,
+            0.9915
           ],
-          "volume": 1279268.8405870001
+          "volume": 1330194.17668
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -5733,10 +5733,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0135,
+            0.9865
           ],
-          "volume": 1349480.573491
+          "volume": 1376654.7133630004
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -5751,10 +5751,10 @@
             "아니오"
           ],
           "prices": [
-            0.4,
-            0.6
+            0.435,
+            0.565
           ],
-          "volume": 1367588.9295829998
+          "volume": 1424648.0103589997
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -5772,7 +5772,7 @@
             0.535,
             0.465
           ],
-          "volume": 1966276.9606530003
+          "volume": 1989705.4209719999
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
@@ -5787,10 +5787,10 @@
             "아니오"
           ],
           "prices": [
-            0.015,
-            0.985
+            0.0125,
+            0.9875
           ],
-          "volume": 935906.2126859999
+          "volume": 966166.9936009999
         }
       ]
     },
@@ -5850,10 +5850,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.018,
+            0.982
           ],
-          "volume": 248526.35460500003
+          "volume": 248772.29460500003
         }
       ]
     },
@@ -5877,10 +5877,10 @@
             "아니오"
           ],
           "prices": [
-            0.205,
-            0.795
+            0.24,
+            0.76
           ],
-          "volume": 36703.04543900001
+          "volume": 37954.610056000005
         },
         {
           "question_en": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
@@ -5895,10 +5895,10 @@
             "아니오"
           ],
           "prices": [
-            0.295,
-            0.705
+            0.255,
+            0.745
           ],
-          "volume": 17896.887143
+          "volume": 18149.397143
         },
         {
           "question_en": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
@@ -5913,10 +5913,10 @@
             "아니오"
           ],
           "prices": [
-            0.355,
-            0.645
+            0.365,
+            0.635
           ],
-          "volume": 23782.482492000003
+          "volume": 25279.420061
         },
         {
           "question_en": "Will the Fed hike-pause-pause in the next three decisions (Dec-Jan-Mar)?",
@@ -5931,10 +5931,10 @@
             "아니오"
           ],
           "prices": [
-            0.12,
-            0.88
+            0.09,
+            0.91
           ],
-          "volume": 7148.501627999999
+          "volume": 7306.778294
         },
         {
           "question_en": "Will the Fed hike-pause-cut in the next three decisions (Dec-Jan-Mar)?",
@@ -5949,10 +5949,10 @@
             "아니오"
           ],
           "prices": [
-            0.014,
-            0.986
+            0.012,
+            0.988
           ],
-          "volume": 3091.7081640000006
+          "volume": 3123.0781640000005
         },
         {
           "question_en": "Will the Fed pause-pause-cut in the next three decisions (Dec-Jan-Mar)?",
@@ -5967,10 +5967,10 @@
             "아니오"
           ],
           "prices": [
-            0.0045,
-            0.9955
+            0.003,
+            0.997
           ],
-          "volume": 2998.9772760000005
+          "volume": 3018.9772759999996
         },
         {
           "question_en": "Will the Fed decide differently in the next three decisions (Dec-Jan-Mar)?",
@@ -5985,8 +5985,8 @@
             "아니오"
           ],
           "prices": [
-            0.038,
-            0.962
+            0.049,
+            0.951
           ],
           "volume": 2627.2906749999997
         }
@@ -6012,10 +6012,10 @@
             "아니오"
           ],
           "prices": [
-            0.0115,
-            0.9885
+            0.022,
+            0.978
           ],
-          "volume": 108839.36188499999
+          "volume": 123173.17449100001
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
@@ -6030,10 +6030,10 @@
             "아니오"
           ],
           "prices": [
-            0.051,
-            0.949
+            0.058,
+            0.942
           ],
-          "volume": 121031.00892300002
+          "volume": 125118.64740799998
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the March 2027 meeting?",
@@ -6048,10 +6048,10 @@
             "아니오"
           ],
           "prices": [
-            0.405,
-            0.595
+            0.365,
+            0.635
           ],
-          "volume": 139574.192864
+          "volume": 142659.88408
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
@@ -6066,10 +6066,10 @@
             "아니오"
           ],
           "prices": [
-            0.515,
-            0.485
+            0.545,
+            0.455
           ],
-          "volume": 265589.0764380001
+          "volume": 268594.59625199996
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?",
@@ -6084,10 +6084,10 @@
             "아니오"
           ],
           "prices": [
-            0.0125,
-            0.9875
+            0.013,
+            0.987
           ],
-          "volume": 99849.91259400001
+          "volume": 104751.793936
         }
       ]
     },
@@ -6147,10 +6147,10 @@
             "아니오"
           ],
           "prices": [
-            0.018,
-            0.982
+            0.0185,
+            0.9815
           ],
-          "volume": 478816.470574
+          "volume": 478839.7205739999
         }
       ]
     },
@@ -6174,10 +6174,10 @@
             "아니오"
           ],
           "prices": [
-            0.033,
-            0.967
+            0.0315,
+            0.9685
           ],
-          "volume": 12278.582059999999
+          "volume": 20319.585091000004
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the April 2027 meeting?",
@@ -6192,10 +6192,10 @@
             "아니오"
           ],
           "prices": [
-            0.1,
-            0.9
+            0.115,
+            0.885
           ],
-          "volume": 25096.610442000005
+          "volume": 29672.950113000006
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the April 2027 meeting?",
@@ -6210,10 +6210,10 @@
             "아니오"
           ],
           "prices": [
-            0.635,
-            0.365
+            0.655,
+            0.345
           ],
-          "volume": 43494.923429
+          "volume": 56023.375200999995
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?",
@@ -6228,10 +6228,10 @@
             "아니오"
           ],
           "prices": [
-            0.205,
-            0.795
+            0.195,
+            0.805
           ],
-          "volume": 87616.13101599998
+          "volume": 97077.96509900001
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the April 2027 meeting?",
@@ -6246,10 +6246,10 @@
             "아니오"
           ],
           "prices": [
-            0.024,
-            0.976
+            0.0145,
+            0.9855
           ],
-          "volume": 9079.396778000002
+          "volume": 10810.180830000001
         }
       ]
     },
@@ -6327,10 +6327,10 @@
             "아니오"
           ],
           "prices": [
-            0.0355,
-            0.9645
+            0.0245,
+            0.9755
           ],
-          "volume": 49771.561695
+          "volume": 50049.03169500001
         },
         {
           "question_en": "Will the next UK election be called by June 30, 2027?",
@@ -6345,10 +6345,10 @@
             "아니오"
           ],
           "prices": [
-            0.26,
-            0.74
+            0.27,
+            0.73
           ],
-          "volume": 13456.613748999998
+          "volume": 13537.943749000002
         },
         {
           "question_en": "Will the next UK election be called by June 30, 2026?",
@@ -6426,10 +6426,10 @@
             "아니오"
           ],
           "prices": [
-            0.23,
-            0.77
+            0.235,
+            0.765
           ],
-          "volume": 5272.025784
+          "volume": 5292.0257839999995
         },
         {
           "question_en": "Kraken IPO by June 30, 2027?",
@@ -6444,8 +6444,8 @@
             "아니오"
           ],
           "prices": [
-            0.0355,
-            0.9645
+            0.0445,
+            0.9555
           ],
           "volume": 4834.662328999999
         },
@@ -6462,8 +6462,8 @@
             "아니오"
           ],
           "prices": [
-            0.03,
-            0.97
+            0.023,
+            0.977
           ],
           "volume": 5929.837582
         },
@@ -6480,10 +6480,10 @@
             "아니오"
           ],
           "prices": [
-            0.017,
-            0.983
+            0.018,
+            0.982
           ],
-          "volume": 589724.08573
+          "volume": 590174.55573
         },
         {
           "question_en": "Kraken IPO by June 30, 2026?",
@@ -6630,8 +6630,8 @@
             "아니오"
           ],
           "prices": [
-            0.385,
-            0.615
+            0.39,
+            0.61
           ],
           "volume": 1201.159514
         }
@@ -6693,8 +6693,8 @@
             "아니오"
           ],
           "prices": [
-            0.0285,
-            0.9715
+            0.027,
+            0.973
           ],
           "volume": 11627.205254
         },
@@ -6711,10 +6711,10 @@
             "아니오"
           ],
           "prices": [
-            0.1265,
-            0.8735
+            0.137,
+            0.863
           ],
-          "volume": 11468.393887
+          "volume": 11506.393887
         },
         {
           "question_en": "Will any country leave NATO by December 31, 2026?",
@@ -6732,7 +6732,7 @@
             0.012,
             0.988
           ],
-          "volume": 430225.244135
+          "volume": 430231.24413500004
         }
       ]
     },
@@ -6756,8 +6756,8 @@
             "아니오"
           ],
           "prices": [
-            0.33,
-            0.67
+            0.335,
+            0.665
           ],
           "volume": 7819.518247
         },
@@ -6774,8 +6774,8 @@
             "아니오"
           ],
           "prices": [
-            0.145,
-            0.855
+            0.15,
+            0.85
           ],
           "volume": 4801.9629970000005
         },
@@ -6849,7 +6849,7 @@
             0.0225,
             0.9775
           ],
-          "volume": 400838.6801789999
+          "volume": 401762.68017899996
         }
       ]
     },
@@ -6873,10 +6873,10 @@
             "아니오"
           ],
           "prices": [
-            0.1005,
-            0.8995
+            0.1245,
+            0.8755
           ],
-          "volume": 1135.96861
+          "volume": 1199.9727070000001
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 2.75% at the end of 2027?",
@@ -6891,8 +6891,8 @@
             "아니오"
           ],
           "prices": [
-            0.031,
-            0.969
+            0.0325,
+            0.9675
           ],
           "volume": 1014.1351380000001
         },
@@ -6909,8 +6909,8 @@
             "아니오"
           ],
           "prices": [
-            0.04,
-            0.96
+            0.039,
+            0.961
           ],
           "volume": 848.8655589999998
         },
@@ -6981,8 +6981,8 @@
             "아니오"
           ],
           "prices": [
-            0.13,
-            0.87
+            0.125,
+            0.875
           ],
           "volume": 2407.4388320000003
         },
@@ -6999,8 +6999,8 @@
             "아니오"
           ],
           "prices": [
-            0.27,
-            0.73
+            0.29,
+            0.71
           ],
           "volume": 7417.920147000001
         },
@@ -7017,10 +7017,10 @@
             "아니오"
           ],
           "prices": [
-            0.255,
-            0.745
+            0.24,
+            0.76
           ],
-          "volume": 4190.649204
+          "volume": 4190.649203999999
         },
         {
           "question_en": "Will the upper bound of the target federal funds rate be 4.75% at the end of 2027?",
@@ -7071,8 +7071,8 @@
             "아니오"
           ],
           "prices": [
-            0.046,
-            0.954
+            0.0465,
+            0.9535
           ],
           "volume": 1786.01174
         },
@@ -7107,8 +7107,8 @@
             "아니오"
           ],
           "prices": [
-            0.1215,
-            0.8785
+            0.1165,
+            0.8835
           ],
           "volume": 1363.986111
         },
@@ -7242,10 +7242,10 @@
             "아니오"
           ],
           "prices": [
-            0.085,
-            0.915
+            0.105,
+            0.895
           ],
-          "volume": 8535.564607
+          "volume": 9251.474487
         },
         {
           "question_en": "Fed rate cut by July 2027 meeting?",
@@ -7260,8 +7260,8 @@
             "아니오"
           ],
           "prices": [
-            0.46,
-            0.54
+            0.47,
+            0.53
           ],
           "volume": 161.763798
         },
@@ -7278,10 +7278,10 @@
             "아니오"
           ],
           "prices": [
-            0.225,
-            0.775
+            0.265,
+            0.735
           ],
-          "volume": 805.647377
+          "volume": 931.4540440000001
         },
         {
           "question_en": "Fed rate cut by June 2027 meeting?",
@@ -7296,8 +7296,8 @@
             "아니오"
           ],
           "prices": [
-            0.3,
-            0.7
+            0.315,
+            0.685
           ],
           "volume": 42.541920000000005
         },
@@ -7371,7 +7371,7 @@
             0.006,
             0.994
           ],
-          "volume": 589426.5762700001
+          "volume": 610877.9010459998
         }
       ]
     },
