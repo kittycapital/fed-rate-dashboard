@@ -1,80 +1,76 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T02:18:55.990751Z",
-    "year": 2026,
+    "updated_at": "2027-01-01T01:43:59.612019Z",
+    "year": 2027,
     "version": "3.5"
   },
   "fomc_calendar": [
     {
-      "date": "2026-01-27",
-      "end_date": "2026-01-28",
+      "date": "2027-01-26",
+      "end_date": "2027-01-27",
       "month": 1,
-      "year": 2026,
+      "year": 2027,
       "label": "1월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-03-17",
-      "end_date": "2026-03-18",
+      "date": "2027-03-16",
+      "end_date": "2027-03-17",
       "month": 3,
-      "year": 2026,
+      "year": 2027,
       "label": "3월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-04-28",
-      "end_date": "2026-04-29",
+      "date": "2027-04-27",
+      "end_date": "2027-04-28",
       "month": 4,
-      "year": 2026,
+      "year": 2027,
       "label": "4월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-06-16",
-      "end_date": "2026-06-17",
+      "date": "2027-06-15",
+      "end_date": "2027-06-16",
       "month": 6,
-      "year": 2026,
+      "year": 2027,
       "label": "6월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-07-28",
-      "end_date": "2026-07-29",
+      "date": "2027-07-27",
+      "end_date": "2027-07-28",
       "month": 7,
-      "year": 2026,
+      "year": 2027,
       "label": "7월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-09-15",
-      "end_date": "2026-09-16",
+      "date": "2027-09-21",
+      "end_date": "2027-09-22",
       "month": 9,
-      "year": 2026,
+      "year": 2027,
       "label": "9월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-10-27",
-      "end_date": "2026-10-28",
+      "date": "2027-10-26",
+      "end_date": "2027-10-27",
       "month": 10,
-      "year": 2026,
+      "year": 2027,
       "label": "10월",
-      "is_past": true
+      "is_past": false
     },
     {
-      "date": "2026-12-08",
-      "end_date": "2026-12-09",
+      "date": "2027-12-14",
+      "end_date": "2027-12-15",
       "month": 12,
-      "year": 2026,
+      "year": 2027,
       "label": "12월",
-      "is_past": true
+      "is_past": false
     }
   ],
   "sofr": [
-    {
-      "date": "2026-08-19",
-      "rate": 3.62
-    },
     {
       "date": "2026-08-20",
       "rate": 3.63
@@ -430,13 +426,17 @@
     {
       "date": "2026-12-29",
       "rate": 4.21
+    },
+    {
+      "date": "2026-12-30",
+      "rate": 4.2
     }
   ],
   "fed_funds_target": {
     "upper": 4.25,
-    "upper_date": "2026-12-30",
+    "upper_date": "2026-12-31",
     "lower": 4.0,
-    "lower_date": "2026-12-30"
+    "lower_date": "2026-12-31"
   },
   "polymarket": [
     {
@@ -463,3165 +463,6 @@
             1.0
           ],
           "volume": 637103.7210340004
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-january",
-      "title": "Fed decision in January?",
-      "title_ko": "1월 FOMC 금리 결정",
-      "endDate": "2026-01-28T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Fed decreases interest rates by 50+ bps after January 2026 meeting?",
-          "question_ko": "Fed decreases interest rates by 50+ bps after January 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 235065166.637259
-        },
-        {
-          "question_en": "Fed decreases interest rates by 25 bps after January 2026 meeting?",
-          "question_ko": "Fed decreases interest rates by 25 bps after January 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 101211542.667667
-        },
-        {
-          "question_en": "No change in Fed interest rates after January 2026 meeting?",
-          "question_ko": "No change in Fed interest rates after January 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 106767096.072298
-        },
-        {
-          "question_en": "Fed increases interest rates by 25+ bps after January 2026 meeting?",
-          "question_ko": "Fed increases interest rates by 25+ bps after January 2026 meeting?",
-          "groupItemTitle_en": "25+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 216455743.153891
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-dissent-combo-in-january",
-      "title": "Fed Decision & Dissent Combo in January?",
-      "title_ko": "Fed Decision & Dissent Combo in January?",
-      "endDate": "2026-01-28T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the January 2026 FOMC decision result in no change with <2 dissents?",
-          "question_ko": "Will the January 2026 FOMC decision result in no change with <2 dissents?",
-          "groupItemTitle_en": "No change, Dissents: <2",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 7334.741298
-        },
-        {
-          "question_en": "Will the January 2026 FOMC decision result in no change with ≥2 dissents?",
-          "question_ko": "Will the January 2026 FOMC decision result in no change with ≥2 dissents?",
-          "groupItemTitle_en": "No change, Dissents: ≥2",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 6729.76147
-        },
-        {
-          "question_en": "Will the January 2026 FOMC decision result in a 25bp cut with <2 dissents?",
-          "question_ko": "Will the January 2026 FOMC decision result in a 25bp cut with <2 dissents?",
-          "groupItemTitle_en": "25bp cut, Dissents: <2",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2377.643432
-        },
-        {
-          "question_en": "Will the January 2026 FOMC decision result in a 25bp cut with ≥2 dissents?",
-          "question_ko": "Will the January 2026 FOMC decision result in a 25bp cut with ≥2 dissents?",
-          "groupItemTitle_en": "25bp cut, Dissents: ≥2",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 7722.932075
-        },
-        {
-          "question_en": "Will the January 2026 FOMC decision result in any other outcome?",
-          "question_ko": "Will the January 2026 FOMC decision result in any other outcome?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 9253.798349
-        }
-      ]
-    },
-    {
-      "slug": "fed-rate-cut-by-359",
-      "title": "Fed rate cut by...?",
-      "title_ko": "Fed rate cut by...?",
-      "endDate": "2026-01-28T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Fed rate cut by October 2025 meeting?",
-          "question_ko": "Fed rate cut by October 2025 meeting?",
-          "groupItemTitle_en": "October meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 868492.827289
-        },
-        {
-          "question_en": "Fed rate cut by December 2025 meeting?",
-          "question_ko": "Fed rate cut by December 2025 meeting?",
-          "groupItemTitle_en": "December meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 264171.197699
-        },
-        {
-          "question_en": "Fed rate cut by January 2026 meeting?",
-          "question_ko": "Fed rate cut by January 2026 meeting?",
-          "groupItemTitle_en": "January meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 409366.047575
-        }
-      ]
-    },
-    {
-      "slug": "march-fed-derivative-pause-or-cut-favored-on-jan-28",
-      "title": "March Fed Derivative: Pause or Cut favored on Jan 28?",
-      "title_ko": "March Fed Derivative: Pause or Cut favored on Jan 28?",
-      "endDate": "2026-01-28T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "March Fed Derivative: Pause or Cut favored on Jan 28?",
-          "question_ko": "March Fed Derivative: Pause or Cut favored on Jan 28?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "No change",
-            "25 bps decrease"
-          ],
-          "outcomes_ko": [
-            "동결",
-            "25bp 인하"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 9770.593122
-        }
-      ]
-    },
-    {
-      "slug": "next-three-fed-decisions",
-      "title": "Fed decisions (Oct-Jan)",
-      "title_ko": "Fed decisions (Oct-Jan)",
-      "endDate": "2026-01-31T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 333493.945565
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 307068.902153
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 69258.191049
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 44098.780132
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 151417.609493
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 32349.196126
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Oct–Dec–Jan)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Oct–Dec–Jan)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 125242.677618
-        }
-      ]
-    },
-    {
-      "slug": "fed-cuts-25-bps-in-march-odds-15-by-february-13",
-      "title": "Fed cuts 25 bps in March Odds >15% by February 13?",
-      "title_ko": "Fed cuts 25 bps in March Odds >15% by February 13?",
-      "endDate": "2026-02-13T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Fed cuts 25 bps in March Odds >15% by February 13?",
-          "question_ko": "Fed cuts 25 bps in March Odds >15% by February 13?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 20448.701141
-        }
-      ]
-    },
-    {
-      "slug": "march-fed-derivative-25bps-cut-flips-pause-by-feb-28",
-      "title": "March Fed Derivative: \"25bps cut\" flips \"Pause\" by Feb 28?",
-      "title_ko": "March Fed Derivative: \"25bps cut\" flips \"Pause\" by Feb 28?",
-      "endDate": "2026-02-28T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "March Fed Derivative: \"25bps cut\" flips \"Pause\" by Feb 28?",
-          "question_ko": "March Fed Derivative: \"25bps cut\" flips \"Pause\" by Feb 28?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 134354.120318
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-march-885",
-      "title": "Fed decision in March?",
-      "title_ko": "3월 FOMC 금리 결정",
-      "endDate": "2026-03-18T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the March 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the March 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 87103283.7263213
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the March 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the March 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25+ bps after the March 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25+ bps after the March 2026 meeting?",
-          "groupItemTitle_en": "25+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 172972056.63332495
-        }
-      ]
-    },
-    {
-      "slug": "will-waller-dissent-the-next-fed-decision",
-      "title": "Will Christopher Waller dissent the next Fed Decision?",
-      "title_ko": "Will Christopher Waller dissent the next Fed Decision?",
-      "endDate": "2026-03-18T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will Christopher Waller dissent the next Fed Decision?",
-          "question_ko": "Will Christopher Waller dissent the next Fed Decision?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 18135.87241500001
-        }
-      ]
-    },
-    {
-      "slug": "will-stephen-miran-dissent-the-next-fed-decision",
-      "title": "Will Stephen Miran dissent the next Fed decision?",
-      "title_ko": "Will Stephen Miran dissent the next Fed decision?",
-      "endDate": "2026-03-18T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will Stephen Miran dissent the next Fed decision?",
-          "question_ko": "Will Stephen Miran dissent the next Fed decision?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 0.0
-        }
-      ]
-    },
-    {
-      "slug": "next-three-fed-decisions-847",
-      "title": "Fed decisions (Dec-Mar)",
-      "title_ko": "Fed decisions (Dec-Mar)",
-      "endDate": "2026-03-18T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 77631.17676
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 198337.033025
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 93636.30559
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 19539.729531
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 17101.829509
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 19297.003047
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Dec–Jan–Mar)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Dec–Jan–Mar)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-april",
-      "title": "Fed decision in April?",
-      "title_ko": "4월 FOMC 금리 결정",
-      "endDate": "2026-04-29T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 66025383.9220003
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the April 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the April 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 65311948.7161929
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the April 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the April 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 76909226.49304736
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25+ bps after the April 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25+ bps after the April 2026 meeting?",
-          "groupItemTitle_en": "25+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 75978206.16104123
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-jan-apr",
-      "title": "Fed decisions (Jan-Apr)",
-      "title_ko": "Fed decisions (Jan-Apr)",
-      "endDate": "2026-04-29T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2754.756191
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 8555.3822
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 6537.133039
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 22139.159618
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 116256.4135779998
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 250133.501041
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Jan–Mar–Apr)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Jan–Mar–Apr)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 289268.1760079999
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-june-825",
-      "title": "Fed Decision in June?",
-      "title_ko": "6월 FOMC 금리 결정",
-      "endDate": "2026-06-17T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the June 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the June 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 37866883.42341023
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the June 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the June 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 30934915.761426214
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the June 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the June 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 43061416.20801809
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25 bps after the June 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25 bps after the June 2026 meeting?",
-          "groupItemTitle_en": "25 bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 31037182.120555956
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 50+ bps after the June 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 50+ bps after the June 2026 meeting?",
-          "groupItemTitle_en": "50+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 21740489.034398694
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-mar-jun",
-      "title": "Fed decisions (Mar-Jun)",
-      "title_ko": "Fed decisions (Mar-Jun)",
-      "endDate": "2026-06-17T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 0.0
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 497869.4897709998
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 622782.4667319984
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 206503.83316900005
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 538837.7116479997
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Mar–Apr–Jun)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Mar–Apr–Jun)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 467986.7716780006
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-july-181",
-      "title": "Fed Decision in July?",
-      "title_ko": "7월 FOMC 금리 결정",
-      "endDate": "2026-07-29T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the July 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the July 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 22015343.545755006
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the July 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the July 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 27994692.422440995
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the July 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the July 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 40497085.547722004
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25 bps after the July 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25 bps after the July 2026 meeting?",
-          "groupItemTitle_en": "25 bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 25890005.575899016
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 50+ bps after the July 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 50+ bps after the July 2026 meeting?",
-          "groupItemTitle_en": "50+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 27556966.68968001
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-apr-jul",
-      "title": "Fed decisions (Apr-Jul)",
-      "title_ko": "Fed decisions (Apr-Jul)",
-      "endDate": "2026-07-29T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 10772.686518
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 6128.237614000001
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 8247.6811
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 14836.763689
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 466300.0524960001
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 84553.54955099996
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 7309.683490000001
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 4871.3940139999995
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Apr–Jun–Jul)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Apr–Jun–Jul)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 325565.9514810001
-        }
-      ]
-    },
-    {
-      "slug": "what-will-happen-before-gta-vi",
-      "title": "What will happen before GTA VI?",
-      "title_ko": "What will happen before GTA VI?",
-      "endDate": "2026-07-31T12:00:00Z",
-      "closed": false,
-      "markets": [
-        {
-          "question_en": "Another pandemic before GTA VI?",
-          "question_ko": "Another pandemic before GTA VI?",
-          "groupItemTitle_en": "Another Pandemic",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.505,
-            0.495
-          ],
-          "volume": 35453.83093699998
-        },
-        {
-          "question_en": "Russia-Ukraine Ceasefire before GTA VI?",
-          "question_ko": "Russia-Ukraine Ceasefire before GTA VI?",
-          "groupItemTitle_en": "Russia-Ukraine Ceasefire",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 1676301.745145051
-        },
-        {
-          "question_en": "New Rihanna Album before GTA VI?",
-          "question_ko": "New Rihanna Album before GTA VI?",
-          "groupItemTitle_en": "New Rihanna Album",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.505,
-            0.495
-          ],
-          "volume": 883791.7188980004
-        },
-        {
-          "question_en": "New Playboi Carti Album before GTA VI?",
-          "question_ko": "New Playboi Carti Album before GTA VI?",
-          "groupItemTitle_en": "New Playboi Carti Album ",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.505,
-            0.495
-          ],
-          "volume": 754142.8929229997
-        },
-        {
-          "question_en": "Will Jesus Christ return before GTA VI?",
-          "question_ko": "Will Jesus Christ return before GTA VI?",
-          "groupItemTitle_en": "Jesus Christ returns",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.495,
-            0.505
-          ],
-          "volume": 11914616.796082042
-        },
-        {
-          "question_en": "Trump out as President before GTA VI?",
-          "question_ko": "Trump out as President before GTA VI?",
-          "groupItemTitle_en": "Trump out as President ",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.495,
-            0.505
-          ],
-          "volume": 716295.9621470004
-        },
-        {
-          "question_en": "Will China invades Taiwan before GTA VI?",
-          "question_ko": "Will China invades Taiwan before GTA VI?",
-          "groupItemTitle_en": "China invades Taiwan ",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.505,
-            0.495
-          ],
-          "volume": 1932895.4740430003
-        },
-        {
-          "question_en": "Will bitcoin hit $1m before GTA VI?",
-          "question_ko": "Will bitcoin hit $1m before GTA VI?",
-          "groupItemTitle_en": "Bitcoin hits $1m",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.4985,
-            0.5015
-          ],
-          "volume": 4774693.322085992
-        },
-        {
-          "question_en": "Will GPT-6 be released before GTA VI?",
-          "question_ko": "Will GPT-6 be released before GTA VI?",
-          "groupItemTitle_en": "GPT-6 released",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.505,
-            0.495
-          ],
-          "volume": 693522.8271460003
-        },
-        {
-          "question_en": "Will Drake release Iceman before GTA VI?",
-          "question_ko": "Will Drake release Iceman before GTA VI?",
-          "groupItemTitle_en": "Drake releases Iceman",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 184867.9642920002
-        }
-      ]
-    },
-    {
-      "slug": "spain-snap-election-called-by",
-      "title": "Spain snap election called by...?",
-      "title_ko": "Spain snap election called by...?",
-      "endDate": "2026-09-01T03:59:00Z",
-      "closed": false,
-      "markets": [
-        {
-          "question_en": "Spain snap election called in 2025?",
-          "question_ko": "Spain snap election called in 2025?",
-          "groupItemTitle_en": "December 31, 2025",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 93498.302024
-        },
-        {
-          "question_en": "Spain snap election called by August 31, 2026?",
-          "question_ko": "Spain snap election called by August 31, 2026?",
-          "groupItemTitle_en": "August 31, 2026",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0005,
-            0.9995
-          ],
-          "volume": 13221.569279
-        },
-        {
-          "question_en": "Spain snap election called by June 30, 2026?",
-          "question_ko": "Spain snap election called by June 30, 2026?",
-          "groupItemTitle_en": "June 30, 2026",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 85707.66623799998
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-jun-sep",
-      "title": "Fed decisions (Jun-Sep)",
-      "title_ko": "Fed decisions (Jun-Sep)",
-      "endDate": "2026-09-16T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2240.784199
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2229.953727
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 1264.553422
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 1914.714053
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 349718.241711
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 104255.456572
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 30490.738752
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 17735.768909000002
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Jun–Jul–Sep)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Jun–Jul–Sep)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 384947.077241
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-september-762",
-      "title": "Fed Decision in September?",
-      "title_ko": "9월 FOMC 금리 결정",
-      "endDate": "2026-09-16T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the September 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the September 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 19739407.147784986
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the September 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the September 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 56255118.64173398
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the September 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the September 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 56435144.72298723
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25 bps after the September 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25 bps after the September 2026 meeting?",
-          "groupItemTitle_en": "25 bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 42158279.47949004
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 50+ bps after the September 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 50+ bps after the September 2026 meeting?",
-          "groupItemTitle_en": "50+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 33434867.861863002
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-juloct-20260617191209856",
-      "title": "Fed decisions (Jul–Oct)",
-      "title_ko": "Fed decisions (Jul–Oct)",
-      "endDate": "2026-10-28T23:59:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Cut–Pause–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Cut–Pause–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Cut–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 17184.146226000008
-        },
-        {
-          "question_en": "Will the Fed Cut–Pause–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Cut–Pause–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Cut–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 9608.648436
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Cut–Cut–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Cut–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 9144.862618
-        },
-        {
-          "question_en": "Will the Fed Cut–Cut–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Cut–Cut–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Cut–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 7550.090748
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 267680.840155
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Pause–Pause–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Pause–Pause–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 70882.15549500001
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Pause–Cut–Pause in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Pause–Cut–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 44813.158798
-        },
-        {
-          "question_en": "Will the Fed Pause–Cut–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed Pause–Cut–Cut in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Pause–Cut–Cut",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 29550.301140000003
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Jul–Sep–Oct)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Jul–Sep–Oct)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 357347.8772670001
-        }
-      ]
-    },
-    {
-      "slug": "fed-rate-hike-by",
-      "title": "Fed rate hike by...?",
-      "title_ko": "Fed rate hike by...?",
-      "endDate": "2026-10-29T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Fed Rate Hike by April 2026 Meeting?",
-          "question_ko": "Fed Rate Hike by April 2026 Meeting?",
-          "groupItemTitle_en": "April Meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 131307.960291
-        },
-        {
-          "question_en": "Fed Rate Hike by June 2026 Meeting?",
-          "question_ko": "Fed Rate Hike by June 2026 Meeting?",
-          "groupItemTitle_en": "June Meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 45784.893284000005
-        },
-        {
-          "question_en": "Fed Rate Hike by July 2026 Meeting?",
-          "question_ko": "Fed Rate Hike by July 2026 Meeting?",
-          "groupItemTitle_en": "July Meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 782907.173051
-        },
-        {
-          "question_en": "Fed Rate Hike by September 2026 Meeting?",
-          "question_ko": "Fed Rate Hike by September 2026 Meeting?",
-          "groupItemTitle_en": "September Meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 1909469.4968559989
-        },
-        {
-          "question_en": "Fed Rate Hike by October 2026 Meeting?",
-          "question_ko": "Fed Rate Hike by October 2026 Meeting?",
-          "groupItemTitle_en": "October Meeting",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 1062292.7221219998
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-october-20260617190323537",
-      "title": "Fed Decision in October?",
-      "title_ko": "10월 FOMC 금리 결정",
-      "endDate": "2026-10-29T03:59:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the October 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the October 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 10661780.604547001
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the October 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the October 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 17835598.072279
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the October 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the October 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 31993966.632922996
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25 bps after the October 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25 bps after the October 2026 meeting?",
-          "groupItemTitle_en": "25 bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 21619678.500434
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 50+ bps after the October 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 50+ bps after the October 2026 meeting?",
-          "groupItemTitle_en": "50+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 19785331.289215002
-        }
-      ]
-    },
-    {
-      "slug": "fed-rate-hike-in-2026",
-      "title": "Fed rate hike in 2026?",
-      "title_ko": "Fed rate hike in 2026?",
-      "endDate": "2026-12-09T00:00:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Fed rate hike in 2026?",
-          "question_ko": "Fed rate hike in 2026?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 10115410.030875996
-        }
-      ]
-    },
-    {
-      "slug": "fed-decisions-sepdec",
-      "title": "Fed decisions (Sep–Dec)",
-      "title_ko": "Fed decisions (Sep–Dec)",
-      "endDate": "2026-12-09T23:59:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Hike–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Hike–Pause–Hike",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 381105.6782849999
-        },
-        {
-          "question_en": "Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Hike–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Hike–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 405820.60854900006
-        },
-        {
-          "question_en": "Will the Fed Hike–Hike–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Hike–Hike–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Hike–Hike–Hike",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 113094.33897800003
-        },
-        {
-          "question_en": "Will the Fed Hike–Hike–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Hike–Hike–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Hike–Hike–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 70051.69078399999
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Pause–Pause–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Pause–Pause–Hike",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2085.734036
-        },
-        {
-          "question_en": "Will the Fed Pause–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Pause–Pause–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Pause–Pause–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 15588.855821999994
-        },
-        {
-          "question_en": "Will the Fed Pause–Hike–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Pause–Hike–Hike in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Pause–Hike–Hike",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2015.1916780000001
-        },
-        {
-          "question_en": "Will the Fed Pause–Hike–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed Pause–Hike–Pause in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Pause–Hike–Pause",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 2695.640647
-        },
-        {
-          "question_en": "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?",
-          "question_ko": "Will the Fed decide differently in the next three decisions (Sep–Oct–Dec)?",
-          "groupItemTitle_en": "Other",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 116474.84321000002
-        }
-      ]
-    },
-    {
-      "slug": "fed-decision-in-december-20260729232808632",
-      "title": "Fed Decision in December?",
-      "title_ko": "12월 FOMC 금리 결정",
-      "endDate": "2026-12-10T04:59:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
-          "groupItemTitle_en": "50+ bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 29688466.832249
-        },
-        {
-          "question_en": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-          "question_ko": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-          "groupItemTitle_en": "25 bps decrease",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 43307430.163262
-        },
-        {
-          "question_en": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-          "question_ko": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-          "groupItemTitle_en": "No change",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 48185238.68785401
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-          "groupItemTitle_en": "25 bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 36035565.46673801
-        },
-        {
-          "question_en": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-          "question_ko": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-          "groupItemTitle_en": "50+ bps increase",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 33732171.821169004
-        }
-      ]
-    },
-    {
-      "slug": "another-fed-rate-hike-in-2026",
-      "title": "Another Fed rate hike in 2026?",
-      "title_ko": "Another Fed rate hike in 2026?",
-      "endDate": "2026-12-10T04:59:00Z",
-      "closed": true,
-      "markets": [
-        {
-          "question_en": "Another Fed rate hike in 2026?",
-          "question_ko": "Another Fed rate hike in 2026?",
-          "groupItemTitle_en": "",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 4596954.382887
-        }
-      ]
-    },
-    {
-      "slug": "what-will-fed-rate-hit-before-2027",
-      "title": "What will Fed Rate hit before 2027?",
-      "title_ko": "What will Fed Rate hit before 2027?",
-      "endDate": "2026-12-31T17:59:00Z",
-      "closed": false,
-      "markets": [
-        {
-          "question_en": "Will the Fed’s upper bound reach 5.0% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 5.0% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 5.0%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0055,
-            0.9945
-          ],
-          "volume": 26432.966415
-        },
-        {
-          "question_en": "Will the Fed’s upper bound reach 5.5% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 5.5% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 5.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0005,
-            0.9995
-          ],
-          "volume": 66596.732719
-        },
-        {
-          "question_en": "Will the Fed’s upper bound reach 5.25% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 5.25% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 5.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0005,
-            0.9995
-          ],
-          "volume": 146170.09258
-        },
-        {
-          "question_en": "Will the Fed’s upper bound reach 4.5% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 4.5% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 4.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.006,
-            0.994
-          ],
-          "volume": 65093.119453
-        },
-        {
-          "question_en": "Will the Fed’s upper bound reach 4.75% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 4.75% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 4.75%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.004,
-            0.996
-          ],
-          "volume": 88635.507951
-        },
-        {
-          "question_en": "Will the Fed’s upper bound reach 4.25% or higher before 2027?",
-          "question_ko": "Will the Fed’s upper bound reach 4.25% or higher before 2027?",
-          "groupItemTitle_en": " ↑ 4.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 217623.97162200007
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 2.0% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 2.0% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 2.0%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.004,
-            0.996
-          ],
-          "volume": 25596.632547
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 1.0% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 1.0% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 1.0%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.007,
-            0.993
-          ],
-          "volume": 3581.472195
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 1.25% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 1.25% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 1.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.002,
-            0.998
-          ],
-          "volume": 8120.914913
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 1.5% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 1.5% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 1.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.002,
-            0.998
-          ],
-          "volume": 31953.390523
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 1.75% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 1.75% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 1.75%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.002,
-            0.998
-          ],
-          "volume": 17434.484543
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 0.75% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 0.75% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 0.75%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0015,
-            0.9985
-          ],
-          "volume": 2247.693105
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 0.5% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 0.5% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 0.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0065,
-            0.9935
-          ],
-          "volume": 111950.435239
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 0.25% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 0.25% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 0.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0025,
-            0.9975
-          ],
-          "volume": 142223.790744
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 0% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 0% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 0%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0005,
-            0.9995
-          ],
-          "volume": 30193.628779
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 2.25% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 2.25% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 2.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0075,
-            0.9925
-          ],
-          "volume": 49839.652669
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 2.5% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 2.5% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 2.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.004,
-            0.996
-          ],
-          "volume": 239008.351953
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 2.75% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 2.75% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 2.75%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.014,
-            0.986
-          ],
-          "volume": 388365.664742
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 3.0% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 3.0% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 3.0%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.039,
-            0.961
-          ],
-          "volume": 327320.433099
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 3.25% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 3.25% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 3.25%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0005,
-            0.9995
-          ],
-          "volume": 93794.864147
-        },
-        {
-          "question_en": "Will the Fed’s lower bound reach 3.5% or lower before 2027?",
-          "question_ko": "Will the Fed’s lower bound reach 3.5% or lower before 2027?",
-          "groupItemTitle_en": " ↓ 3.5%",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            1.0,
-            0.0
-          ],
-          "volume": 9003.116064
         }
       ]
     },
@@ -3699,10 +540,10 @@
             "아니오"
           ],
           "prices": [
-            0.0015,
-            0.9985
+            0.0005,
+            0.9995
           ],
-          "volume": 150272.335438
+          "volume": 150292.735438
         },
         {
           "question_en": "Macron out by October 31, 2025?",
@@ -3780,10 +621,10 @@
             "아니오"
           ],
           "prices": [
-            0.002,
-            0.998
+            0.0015,
+            0.9985
           ],
-          "volume": 297407.123618
+          "volume": 297461.883618
         }
       ]
     },
@@ -3825,8 +666,8 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.003,
+            0.997
           ],
           "volume": 163465.923634
         },
@@ -3909,7 +750,7 @@
             0.065,
             0.935
           ],
-          "volume": 7996.758456
+          "volume": 8005.290371
         },
         {
           "question_en": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2027?",
@@ -3927,7 +768,7 @@
             0.1,
             0.9
           ],
-          "volume": 6635.505935
+          "volume": 6641.670768
         },
         {
           "question_en": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2026?",
@@ -3942,10 +783,10 @@
             "아니오"
           ],
           "prices": [
-            0.003,
-            0.997
+            0.0045,
+            0.9955
           ],
-          "volume": 124117.990033
+          "volume": 124227.990033
         }
       ]
     },
@@ -4023,10 +864,10 @@
             "아니오"
           ],
           "prices": [
-            0.034,
-            0.966
+            0.0075,
+            0.9925
           ],
-          "volume": 241620.914237
+          "volume": 248702.314213
         },
         {
           "question_en": "Taylor Swift pregnant before 2028?",
@@ -4041,10 +882,10 @@
             "아니오"
           ],
           "prices": [
-            0.83,
-            0.17
+            0.825,
+            0.175
           ],
-          "volume": 207090.096242
+          "volume": 208292.58443
         },
         {
           "question_en": "Taylor Swift pregnant by June 30, 2027?",
@@ -4059,10 +900,10 @@
             "아니오"
           ],
           "prices": [
-            0.715,
-            0.285
+            0.73,
+            0.27
           ],
-          "volume": 240324.42467
+          "volume": 241378.788793
         },
         {
           "question_en": "Taylor Swift pregnant by March 31, 2027?",
@@ -4077,8 +918,8 @@
             "아니오"
           ],
           "prices": [
-            0.53,
-            0.47
+            0.57,
+            0.43
           ],
           "volume": 693.114731
         }
@@ -4194,10 +1035,10 @@
             "아니오"
           ],
           "prices": [
-            0.01,
-            0.99
+            0.0025,
+            0.9975
           ],
-          "volume": 11901.995464
+          "volume": 11969.375464
         },
         {
           "question_en": "Mike Johnson out as Speaker by October 31?",
@@ -4216,87 +1057,6 @@
             1.0
           ],
           "volume": 2125.53466
-        }
-      ]
-    },
-    {
-      "slug": "will-openai-launch-a-consumer-hardware-product-by",
-      "title": "Will OpenAI launch a consumer hardware product by...?",
-      "title_ko": "Will OpenAI launch a consumer hardware product by...?",
-      "endDate": "2027-01-01T04:59:00Z",
-      "closed": false,
-      "markets": [
-        {
-          "question_en": "Will OpenAI launch a new consumer hardware product in 2025?",
-          "question_ko": "Will OpenAI launch a new consumer hardware product in 2025?",
-          "groupItemTitle_en": "December 31, 2025",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 41235.900836
-        },
-        {
-          "question_en": "Will OpenAI launch a new consumer hardware product by March 31, 2026?",
-          "question_ko": "Will OpenAI launch a new consumer hardware product by March 31, 2026?",
-          "groupItemTitle_en": "March 31, 2026",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 184752.00852400006
-        },
-        {
-          "question_en": "Will OpenAI launch a new consumer hardware product by October 31, 2026?",
-          "question_ko": "Will OpenAI launch a new consumer hardware product by October 31, 2026?",
-          "groupItemTitle_en": "October 31, 2026",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.0,
-            1.0
-          ],
-          "volume": 181043.41122900002
-        },
-        {
-          "question_en": "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
-          "question_ko": "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
-          "groupItemTitle_en": "December 31, 2026",
-          "outcomes_en": [
-            "Yes",
-            "No"
-          ],
-          "outcomes_ko": [
-            "예",
-            "아니오"
-          ],
-          "prices": [
-            0.004,
-            0.996
-          ],
-          "volume": 123597.083849
         }
       ]
     },
@@ -4356,10 +1116,10 @@
             "아니오"
           ],
           "prices": [
-            0.003,
-            0.997
+            0.002,
+            0.998
           ],
-          "volume": 1095272.413883
+          "volume": 1096128.696883
         },
         {
           "question_en": "US x Russia military clash by January 31, 2026?",
@@ -4419,10 +1179,10 @@
             "아니오"
           ],
           "prices": [
-            0.002,
-            0.998
+            0.001,
+            0.999
           ],
-          "volume": 713355.861367
+          "volume": 735786.861367
         },
         {
           "question_en": "Will Russia invade a NATO country by June 30, 2026?",
@@ -4500,10 +1260,10 @@
             "아니오"
           ],
           "prices": [
-            0.0085,
-            0.9915
+            0.0055,
+            0.9945
           ],
-          "volume": 712370.837967
+          "volume": 714773.107967
         },
         {
           "question_en": "Israel and Syria normalize relations by June 30, 2026?",
@@ -4581,10 +1341,10 @@
             "아니오"
           ],
           "prices": [
-            0.998,
-            0.002
+            0.999,
+            0.001
           ],
-          "volume": 396597.110343
+          "volume": 398242.397291
         },
         {
           "question_en": "Will 3 Fed rate hikes happen in 2026?",
@@ -4602,7 +1362,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 269714.4191
+          "volume": 269864.2191
         },
         {
           "question_en": "Will 4 Fed rate hikes happen in 2026?",
@@ -4662,10 +1422,10 @@
             "아니오"
           ],
           "prices": [
-            0.999,
-            0.001
+            0.9995,
+            0.0005
           ],
-          "volume": 10830189.627794
+          "volume": 10832449.63358
         },
         {
           "question_en": "Will 1 Fed rate cut happen in 2026?",
@@ -4680,8 +1440,8 @@
             "아니오"
           ],
           "prices": [
-            0.0005,
-            0.9995
+            0.001,
+            0.999
           ],
           "volume": 4462810.05258
         },
@@ -4737,7 +1497,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 2873761.787957
+          "volume": 2873762.927957
         },
         {
           "question_en": "Will 5 Fed rate cuts happen in 2026?",
@@ -4827,7 +1587,7 @@
             0.0005,
             0.9995
           ],
-          "volume": 4335614.611018
+          "volume": 4337614.611018
         },
         {
           "question_en": "Will 10 Fed rate cuts happen in 2026?",
@@ -4842,10 +1602,10 @@
             "아니오"
           ],
           "prices": [
-            0.0015,
-            0.9985
+            0.0005,
+            0.9995
           ],
-          "volume": 5648661.669516
+          "volume": 5649719.575516
         },
         {
           "question_en": "Will 11 Fed rate cuts happen in 2026?",
@@ -4905,10 +1665,10 @@
             "아니오"
           ],
           "prices": [
-            0.0015,
-            0.9985
+            0.0005,
+            0.9995
           ],
-          "volume": 313878.568918
+          "volume": 318716.963918
         }
       ]
     },
@@ -5382,10 +2142,10 @@
             "아니오"
           ],
           "prices": [
-            0.0055,
-            0.9945
+            0.0015,
+            0.9985
           ],
-          "volume": 204741.954963
+          "volume": 204774.955963
         }
       ]
     },
@@ -5409,10 +2169,10 @@
             "아니오"
           ],
           "prices": [
-            0.005,
-            0.995
+            0.0045,
+            0.9955
           ],
-          "volume": 14151.059911
+          "volume": 14161.059911
         },
         {
           "question_en": "Will MegaETH perform an airdrop by September 30? ",
@@ -5670,10 +2430,10 @@
             "아니오"
           ],
           "prices": [
-            0.8805,
-            0.1195
+            0.9035,
+            0.0965
           ],
-          "volume": 270820.207252
+          "volume": 273863.607252
         },
         {
           "question_en": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -5688,10 +2448,10 @@
             "아니오"
           ],
           "prices": [
-            0.115,
-            0.885
+            0.085,
+            0.915
           ],
-          "volume": 274665.360152
+          "volume": 285686.651636
         },
         {
           "question_en": "Will the Fed decide differently in the next three decisions (Oct-Dec-Jan)?",
@@ -5706,10 +2466,10 @@
             "아니오"
           ],
           "prices": [
-            0.001,
-            0.999
+            0.0065,
+            0.9935
           ],
-          "volume": 28575.418012
+          "volume": 29721.823012
         }
       ]
     },
@@ -5736,7 +2496,7 @@
             0.0035,
             0.9965
           ],
-          "volume": 5117955.19676
+          "volume": 5371128.802418
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -5754,7 +2514,7 @@
             0.0025,
             0.9975
           ],
-          "volume": 5984246.309196
+          "volume": 6128501.829698
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -5769,10 +2529,10 @@
             "아니오"
           ],
           "prices": [
-            0.115,
-            0.885
+            0.085,
+            0.915
           ],
-          "volume": 7054395.653295
+          "volume": 7221595.557749
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -5787,10 +2547,10 @@
             "아니오"
           ],
           "prices": [
-            0.885,
-            0.115
+            0.905,
+            0.095
           ],
-          "volume": 8918316.214916
+          "volume": 9673806.763479
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
@@ -5805,10 +2565,10 @@
             "아니오"
           ],
           "prices": [
-            0.006,
-            0.994
+            0.0115,
+            0.9885
           ],
-          "volume": 4918163.760651
+          "volume": 5375976.734753
         }
       ]
     },
@@ -5895,10 +2655,10 @@
             "아니오"
           ],
           "prices": [
-            0.56,
-            0.44
+            0.625,
+            0.375
           ],
-          "volume": 108365.629821
+          "volume": 109494.999819
         },
         {
           "question_en": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
@@ -5913,10 +2673,10 @@
             "아니오"
           ],
           "prices": [
-            0.33,
-            0.67
+            0.235,
+            0.765
           ],
-          "volume": 48993.034397
+          "volume": 55667.829756
         },
         {
           "question_en": "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
@@ -5931,10 +2691,10 @@
             "아니오"
           ],
           "prices": [
-            0.0395,
-            0.9605
+            0.056,
+            0.944
           ],
-          "volume": 50194.280879
+          "volume": 50338.610879
         },
         {
           "question_en": "Will the Fed hike-pause-pause in the next three decisions (Dec-Jan-Mar)?",
@@ -5949,10 +2709,10 @@
             "아니오"
           ],
           "prices": [
-            0.026,
-            0.974
+            0.032,
+            0.968
           ],
-          "volume": 18470.229282
+          "volume": 18555.229282
         },
         {
           "question_en": "Will the Fed hike-pause-cut in the next three decisions (Dec-Jan-Mar)?",
@@ -5970,7 +2730,7 @@
             0.007,
             0.993
           ],
-          "volume": 7318.191124
+          "volume": 7368.181124
         },
         {
           "question_en": "Will the Fed pause-pause-cut in the next three decisions (Dec-Jan-Mar)?",
@@ -6003,10 +2763,10 @@
             "아니오"
           ],
           "prices": [
-            0.024,
-            0.976
+            0.027,
+            0.973
           ],
-          "volume": 9013.603036
+          "volume": 9166.593036
         }
       ]
     },
@@ -6030,10 +2790,10 @@
             "아니오"
           ],
           "prices": [
-            0.0085,
-            0.9915
+            0.0065,
+            0.9935
           ],
-          "volume": 265723.137788
+          "volume": 305338.242626
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
@@ -6048,10 +2808,10 @@
             "아니오"
           ],
           "prices": [
-            0.0305,
-            0.9695
+            0.0245,
+            0.9755
           ],
-          "volume": 312161.611336
+          "volume": 345441.839513
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the March 2027 meeting?",
@@ -6066,10 +2826,10 @@
             "아니오"
           ],
           "prices": [
-            0.345,
-            0.655
+            0.235,
+            0.765
           ],
-          "volume": 337502.905927
+          "volume": 374745.550272
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
@@ -6084,10 +2844,10 @@
             "아니오"
           ],
           "prices": [
-            0.615,
-            0.385
+            0.73,
+            0.27
           ],
-          "volume": 503282.912066
+          "volume": 550000.800898
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the March 2027 meeting?",
@@ -6102,10 +2862,10 @@
             "아니오"
           ],
           "prices": [
-            0.011,
-            0.989
+            0.0105,
+            0.9895
           ],
-          "volume": 311194.925155
+          "volume": 352880.81106
         }
       ]
     },
@@ -6165,8 +2925,8 @@
             "아니오"
           ],
           "prices": [
-            0.015,
-            0.985
+            0.013,
+            0.987
           ],
           "volume": 482645.22391
         }
@@ -6192,10 +2952,10 @@
             "아니오"
           ],
           "prices": [
-            0.0275,
-            0.9725
+            0.0295,
+            0.9705
           ],
-          "volume": 77866.021245
+          "volume": 105752.985979
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the April 2027 meeting?",
@@ -6213,7 +2973,7 @@
             0.065,
             0.935
           ],
-          "volume": 87094.032405
+          "volume": 87809.484364
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the April 2027 meeting?",
@@ -6228,10 +2988,10 @@
             "아니오"
           ],
           "prices": [
-            0.505,
-            0.495
+            0.465,
+            0.535
           ],
-          "volume": 125085.161148
+          "volume": 129243.117997
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the April 2027 meeting?",
@@ -6246,10 +3006,10 @@
             "아니오"
           ],
           "prices": [
-            0.365,
-            0.635
+            0.405,
+            0.595
           ],
-          "volume": 163661.424962
+          "volume": 165341.47973
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the April 2027 meeting?",
@@ -6264,10 +3024,10 @@
             "아니오"
           ],
           "prices": [
-            0.028,
-            0.972
+            0.0285,
+            0.9715
           ],
-          "volume": 51424.840084
+          "volume": 52176.553058
         }
       ]
     },
@@ -6291,10 +3051,10 @@
             "아니오"
           ],
           "prices": [
-            0.0145,
-            0.9855
+            0.0175,
+            0.9825
           ],
-          "volume": 26447.22494
+          "volume": 29369.434464
         },
         {
           "question_en": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
@@ -6309,10 +3069,10 @@
             "아니오"
           ],
           "prices": [
-            0.065,
-            0.935
+            0.05,
+            0.95
           ],
-          "volume": 38599.566193
+          "volume": 38797.504765
         },
         {
           "question_en": "Will there be no change in Fed interest rates after the June 2027 meeting?",
@@ -6327,10 +3087,10 @@
             "아니오"
           ],
           "prices": [
-            0.605,
-            0.395
+            0.465,
+            0.535
           ],
-          "volume": 45039.584662
+          "volume": 52145.949491
         },
         {
           "question_en": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
@@ -6345,10 +3105,10 @@
             "아니오"
           ],
           "prices": [
-            0.305,
-            0.695
+            0.455,
+            0.545
           ],
-          "volume": 65531.955076
+          "volume": 122568.125144
         },
         {
           "question_en": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
@@ -6363,10 +3123,10 @@
             "아니오"
           ],
           "prices": [
-            0.012,
-            0.988
+            0.01,
+            0.99
           ],
-          "volume": 43727.484548
+          "volume": 44762.054548
         }
       ]
     },
@@ -6444,8 +3204,8 @@
             "아니오"
           ],
           "prices": [
-            0.0025,
-            0.9975
+            0.002,
+            0.998
           ],
           "volume": 54786.572059
         },
@@ -6543,10 +3303,10 @@
             "아니오"
           ],
           "prices": [
-            0.425,
-            0.575
+            0.445,
+            0.555
           ],
-          "volume": 8301.00395
+          "volume": 8576.708495
         },
         {
           "question_en": "Kraken IPO by June 30, 2027?",
@@ -6561,8 +3321,8 @@
             "아니오"
           ],
           "prices": [
-            0.22,
-            0.78
+            0.2265,
+            0.7735
           ],
           "volume": 8848.203617
         },
@@ -6579,8 +3339,8 @@
             "아니오"
           ],
           "prices": [
-            0.0315,
-            0.9685
+            0.032,
+            0.968
           ],
           "volume": 6442.886896
         },
@@ -6600,7 +3360,7 @@
             0.001,
             0.999
           ],
-          "volume": 615408.134857
+          "volume": 616433.134857
         },
         {
           "question_en": "Kraken IPO by June 30, 2026?",
@@ -6657,10 +3417,10 @@
             "아니오"
           ],
           "prices": [
-            0.009,
-            0.991
+            0.0015,
+            0.9985
           ],
-          "volume": 118458.733913
+          "volume": 118484.023913
         },
         {
           "question_en": "Ukraine election called by August 31, 2026?",
@@ -6729,10 +3489,10 @@
             "아니오"
           ],
           "prices": [
-            0.1225,
-            0.8775
+            0.147,
+            0.853
           ],
-          "volume": 9326.641068
+          "volume": 10540.980134
         },
         {
           "question_en": "Ukraine election called by December 31, 2027?",
@@ -6747,10 +3507,10 @@
             "아니오"
           ],
           "prices": [
-            0.255,
-            0.745
+            0.305,
+            0.695
           ],
-          "volume": 4266.607465
+          "volume": 4336.607465
         }
       ]
     },
@@ -6850,6 +3610,141 @@
             0.9925
           ],
           "volume": 435556.078423
+        }
+      ]
+    },
+    {
+      "slug": "will-openai-launch-a-consumer-hardware-product-by",
+      "title": "Will OpenAI launch a consumer hardware product by...?",
+      "title_ko": "Will OpenAI launch a consumer hardware product by...?",
+      "endDate": "2028-01-01T04:59:00Z",
+      "closed": false,
+      "markets": [
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product in 2025?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product in 2025?",
+          "groupItemTitle_en": "December 31, 2025",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.0,
+            1.0
+          ],
+          "volume": 41235.900836
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by March 31, 2026?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by March 31, 2026?",
+          "groupItemTitle_en": "March 31, 2026",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.0,
+            1.0
+          ],
+          "volume": 184752.00852400006
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by October 31, 2026?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by October 31, 2026?",
+          "groupItemTitle_en": "October 31, 2026",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.0,
+            1.0
+          ],
+          "volume": 181043.41122900002
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
+          "groupItemTitle_en": "December 31, 2026",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.008,
+            0.992
+          ],
+          "volume": 123597.083849
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by March 31, 2027?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by March 31, 2027?",
+          "groupItemTitle_en": "March 31, 2027",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.07,
+            0.93
+          ],
+          "volume": 644.25439
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by June 30, 2027?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by June 30, 2027?",
+          "groupItemTitle_en": "June 30, 2027",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.335,
+            0.665
+          ],
+          "volume": 174.99
+        },
+        {
+          "question_en": "Will OpenAI launch a new consumer hardware product by December 31, 2027?",
+          "question_ko": "Will OpenAI launch a new consumer hardware product by December 31, 2027?",
+          "groupItemTitle_en": "December 31, 2027",
+          "outcomes_en": [
+            "Yes",
+            "No"
+          ],
+          "outcomes_ko": [
+            "예",
+            "아니오"
+          ],
+          "prices": [
+            0.645,
+            0.355
+          ],
+          "volume": 0.0
         }
       ]
     },
@@ -6963,10 +3858,10 @@
             "아니오"
           ],
           "prices": [
-            0.0015,
-            0.9985
+            0.0005,
+            0.9995
           ],
-          "volume": 488396.4174
+          "volume": 489440.2644
         }
       ]
     },
@@ -6990,8 +3885,8 @@
             "아니오"
           ],
           "prices": [
-            0.035,
-            0.965
+            0.034,
+            0.966
           ],
           "volume": 33285.713981
         },
@@ -7008,10 +3903,10 @@
             "아니오"
           ],
           "prices": [
-            0.245,
-            0.755
+            0.24,
+            0.76
           ],
-          "volume": 31131.824618
+          "volume": 31140.824618
         },
         {
           "question_en": "Will 2 Fed rate hikes happen in 2027?",
@@ -7044,10 +3939,10 @@
             "아니오"
           ],
           "prices": [
-            0.195,
-            0.805
+            0.205,
+            0.795
           ],
-          "volume": 48941.873677
+          "volume": 50358.921037
         },
         {
           "question_en": "Will 4 Fed rate hikes happen in 2027?",
@@ -7062,10 +3957,10 @@
             "아니오"
           ],
           "prices": [
-            0.033,
-            0.967
+            0.0615,
+            0.9385
           ],
-          "volume": 3463.300549
+          "volume": 4742.550549
         },
         {
           "question_en": "Will 5 Fed rate hikes happen in 2027?",
@@ -7161,8 +4056,8 @@
             "아니오"
           ],
           "prices": [
-            0.115,
-            0.885
+            0.1135,
+            0.8865
           ],
           "volume": 1578.072849
         },
@@ -7179,8 +4074,8 @@
             "아니오"
           ],
           "prices": [
-            0.0235,
-            0.9765
+            0.0115,
+            0.9885
           ],
           "volume": 1102.175599
         },
@@ -7215,8 +4110,8 @@
             "아니오"
           ],
           "prices": [
-            0.0335,
-            0.9665
+            0.0455,
+            0.9545
           ],
           "volume": 1126.560843
         },
@@ -7233,8 +4128,8 @@
             "아니오"
           ],
           "prices": [
-            0.0745,
-            0.9255
+            0.0845,
+            0.9155
           ],
           "volume": 1269.055346
         },
@@ -7251,8 +4146,8 @@
             "아니오"
           ],
           "prices": [
-            0.028,
-            0.972
+            0.0295,
+            0.9705
           ],
           "volume": 933.00257
         },
@@ -7269,8 +4164,8 @@
             "아니오"
           ],
           "prices": [
-            0.0405,
-            0.9595
+            0.0205,
+            0.9795
           ],
           "volume": 2580.987303
         },
@@ -7287,8 +4182,8 @@
             "아니오"
           ],
           "prices": [
-            0.07,
-            0.93
+            0.075,
+            0.925
           ],
           "volume": 8723.156148
         },
@@ -7323,8 +4218,8 @@
             "아니오"
           ],
           "prices": [
-            0.28,
-            0.72
+            0.305,
+            0.695
           ],
           "volume": 2782.324635
         },
@@ -7341,8 +4236,8 @@
             "아니오"
           ],
           "prices": [
-            0.145,
-            0.855
+            0.15,
+            0.85
           ],
           "volume": 2408.08815
         },
@@ -7359,8 +4254,8 @@
             "아니오"
           ],
           "prices": [
-            0.0615,
-            0.9385
+            0.0625,
+            0.9375
           ],
           "volume": 1807.01174
         },
@@ -7377,8 +4272,8 @@
             "아니오"
           ],
           "prices": [
-            0.014,
-            0.986
+            0.0135,
+            0.9865
           ],
           "volume": 768.21489
         },
@@ -7395,8 +4290,8 @@
             "아니오"
           ],
           "prices": [
-            0.053,
-            0.947
+            0.052,
+            0.948
           ],
           "volume": 1382.986111
         },
@@ -7440,10 +4335,10 @@
             "아니오"
           ],
           "prices": [
-            0.435,
-            0.565
+            0.395,
+            0.605
           ],
-          "volume": 171511.443766
+          "volume": 177631.353766
         },
         {
           "question_en": "Will 1 Fed rate cut happen in 2027?",
@@ -7461,7 +4356,7 @@
             0.275,
             0.725
           ],
-          "volume": 18153.701667
+          "volume": 18225.130239
         },
         {
           "question_en": "Will 2 Fed rate cuts happen in 2027?",
@@ -7476,10 +4371,10 @@
             "아니오"
           ],
           "prices": [
-            0.169,
-            0.831
+            0.1685,
+            0.8315
           ],
-          "volume": 7304.856697
+          "volume": 7305.286697
         },
         {
           "question_en": "Will 3 Fed rate cuts happen in 2027?",
@@ -7497,7 +4392,7 @@
             0.065,
             0.935
           ],
-          "volume": 20230.735516
+          "volume": 20231.085516
         },
         {
           "question_en": "Will 4 Fed rate cuts happen in 2027?",
@@ -7512,10 +4407,10 @@
             "아니오"
           ],
           "prices": [
-            0.0065,
-            0.9935
+            0.0405,
+            0.9595
           ],
-          "volume": 1221.92575
+          "volume": 1798.42575
         },
         {
           "question_en": "Will 5 Fed rate cuts happen in 2027?",
@@ -7530,8 +4425,8 @@
             "아니오"
           ],
           "prices": [
-            0.0255,
-            0.9745
+            0.035,
+            0.965
           ],
           "volume": 1602.847034
         },
@@ -7548,10 +4443,10 @@
             "아니오"
           ],
           "prices": [
-            0.0035,
-            0.9965
+            0.0215,
+            0.9785
           ],
-          "volume": 1691.8475
+          "volume": 2751.8475
         },
         {
           "question_en": "Will 7 Fed rate cuts happen in 2027?",
@@ -7566,10 +4461,10 @@
             "아니오"
           ],
           "prices": [
-            0.005,
-            0.995
+            0.018,
+            0.982
           ],
-          "volume": 1431.66306
+          "volume": 2063.16306
         },
         {
           "question_en": "Will 8 Fed rate cuts happen in 2027?",
@@ -7602,8 +4497,8 @@
             "아니오"
           ],
           "prices": [
-            0.0075,
-            0.9925
+            0.007,
+            0.993
           ],
           "volume": 1224.064
         },
@@ -7656,10 +4551,10 @@
             "아니오"
           ],
           "prices": [
-            0.0125,
-            0.9875
+            0.0205,
+            0.9795
           ],
-          "volume": 2005.89742
+          "volume": 2098.77742
         }
       ]
     },
@@ -7719,10 +4614,10 @@
             "아니오"
           ],
           "prices": [
-            0.305,
-            0.695
+            0.36,
+            0.64
           ],
-          "volume": 48183.278183
+          "volume": 49397.393982
         },
         {
           "question_en": "Will the Fed's upper bound reach 4.75% or higher in 2027?",
@@ -7737,10 +4632,10 @@
             "아니오"
           ],
           "prices": [
-            0.775,
-            0.225
+            0.765,
+            0.235
           ],
-          "volume": 6847.546617
+          "volume": 6867.546617
         },
         {
           "question_en": "Will the Fed's upper bound reach 4.5% or higher in 2027?",
@@ -7773,8 +4668,8 @@
             "아니오"
           ],
           "prices": [
-            0.275,
-            0.725
+            0.295,
+            0.705
           ],
           "volume": 6827.156426
         },
@@ -7809,8 +4704,8 @@
             "아니오"
           ],
           "prices": [
-            0.12,
-            0.88
+            0.115,
+            0.885
           ],
           "volume": 12028.978168
         },
@@ -7827,10 +4722,10 @@
             "아니오"
           ],
           "prices": [
-            0.12,
-            0.88
+            0.105,
+            0.895
           ],
-          "volume": 10699.207864
+          "volume": 11846.587289
         },
         {
           "question_en": "Will the Fed's upper bound reach 3.0% or lower in 2027?",
@@ -7890,10 +4785,10 @@
             "아니오"
           ],
           "prices": [
-            0.0665,
-            0.9335
+            0.111,
+            0.889
           ],
-          "volume": 1604.414436
+          "volume": 2073.674131
         }
       ]
     },
@@ -7917,8 +4812,8 @@
             "아니오"
           ],
           "prices": [
-            0.115,
-            0.885
+            0.12,
+            0.88
           ],
           "volume": 1184.173132
         }
@@ -8016,10 +4911,10 @@
             "아니오"
           ],
           "prices": [
-            0.0185,
-            0.9815
+            0.0155,
+            0.9845
           ],
-          "volume": 39568.651709
+          "volume": 44485.659804
         },
         {
           "question_en": "Fed rate cut by March 2027 meeting?",
@@ -8034,8 +4929,8 @@
             "아니오"
           ],
           "prices": [
-            0.042,
-            0.958
+            0.0395,
+            0.9605
           ],
           "volume": 31191.196192
         },
@@ -8052,8 +4947,8 @@
             "아니오"
           ],
           "prices": [
-            0.355,
-            0.645
+            0.35,
+            0.65
           ],
           "volume": 41882.829499
         },
@@ -8070,10 +4965,10 @@
             "아니오"
           ],
           "prices": [
-            0.07,
-            0.93
+            0.08,
+            0.92
           ],
-          "volume": 5915.920411
+          "volume": 5958.880411
         },
         {
           "question_en": "Fed rate cut by June 2027 meeting?",
@@ -8088,10 +4983,10 @@
             "아니오"
           ],
           "prices": [
-            0.22,
-            0.78
+            0.215,
+            0.785
           ],
-          "volume": 5895.447758
+          "volume": 5899.245224
         },
         {
           "question_en": "Fed rate cut by July 2026 meeting?",
